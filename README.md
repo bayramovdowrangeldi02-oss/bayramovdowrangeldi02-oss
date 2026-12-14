@@ -1,16 +1,21 @@
-## Hi there 👋
+Байрамов Доврангелди
 
-<!--
-**bayramovdowrangeldi02-oss/bayramovdowrangeldi02-oss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Студент ФМКН СКФУ | Будущий учитель информатики и английского языка
+📍 г. Ставрополь
+📧 Email: bayramovdowrangeldi02@gmail.com
 
-Here are some ideas to get you started:
+👨‍🏫 О себе
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Я студент факультета математики и компьютерных наук (ФМКН) Северо-Кавказского федерального университета (СКФУ) по направлению подготовки «Информатика и английский язык» (основной профиль — информатика и ИКТ).
+Прошел педагогическую практику в МБОУ СОШ № 27 г. Ставрополя, где проводил уроки информатики в 3–7 классах. Умею доступно объяснять алгоритмы, основы программирования и правила работы с компьютером школьникам разного возраста.
+
+💻 Профессиональные навыки
+
+• Языки программирования: Python, C++, PascalABC.NET, Scratch
+• Веб-разработка: HTML5, CSS3
+• Офисные и образовательные инструменты: MS Office (Word, Excel, PowerPoint), интерактивная доска, Quizizz, LearningApps, Яндекс.Формы
+• Английский язык: знание технической и компьютерной терминологии, проведение интегрированных занятий
+
+📂 Материалы в этом репозитории
+
+• Portfolio_Bayramov_Dovrangeldi_v4.pptx — презентация-портфолио с подробным описанием опыта практики и методических наработок.
